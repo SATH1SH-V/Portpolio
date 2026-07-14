@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "51407000000013049",
+      "name": "Sathish-Portpolio",
+      "domain": {
+        "id": "50043992873",
+        "name": "sathish-portpolio-60078239879.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60078239879",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
